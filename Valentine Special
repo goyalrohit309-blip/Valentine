@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Beautiful Girl ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: white;
+        }
+        h1 {
+            font-size: 50px;
+        }
+        .heart {
+            font-size: 40px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        .box {
+            background: rgba(255,255,255,0.2);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 30px;
+        }
+        button {
+            background-color: white;
+            color: #ff4b5c;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #ff4b5c;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Happy Valentine’s Day, My Love ❤️</h1>
+    <div class="heart">💖</div>
+
+    <div class="box">
+        <p>
+            Even though miles separate us, my heart is always with you.
+            Every day with you feels like a blessing.
+            I can’t wait until the day I can finally hold you.
+        </p>
+
+        <h2>Reasons I Love You:</h2>
+        <p>1. Your smile brightens my darkest days.</p>
+        <p>2. You support me no matter what.</p>
+        <p>3. You make distance feel small.</p>
+        <p>4. You are my safe place.</p>
+    </div>
+
+    <br>
+
+    <button onclick="showLove()">Click Me ❤️</button>
+
+    <script>
+        function showLove() {
+            alert("You are my forever Valentine 💍❤️");
+        }
+    </script>
+
+</body>
+</html>
